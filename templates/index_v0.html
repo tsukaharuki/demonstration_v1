@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>私のブログ</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>tsukaharuのブログ</h1>
+        <p>日常の出来事や技術について書いています</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="/">ホーム</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="article">
+            <h2>最初の記事: こんにちは！</h2>
+            <p>これは私のブログの最初の記事です。PythonとFlaskを使ってこのサイトを作成しました。</p>
+            <p>日々の学びや興味のあることを共有していきます。</p>
+        </section>
+
+        <section class="article">
+            <h2>2番目の記事: プログラミングについて</h2>
+            <p>プログラミングは楽しいです。特にPythonは初心者にもおすすめです。</p>
+            <p>これからもいろいろなプロジェクトを試してみたいと思います。</p>
+        </section>
+
+        <section class="article">
+            <h2>3番目の記事: 今日の出来事</h2>
+            <p>今日は新しい技術を学んでいました。ブログ形式にするのは意外と楽しいですね。</p>
+            <p>皆さんもぜひ自分のブログを作ってみてください！</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 tsukaharu. All rights reserved.</p>
+    </footer>
+</body>
+</html>
